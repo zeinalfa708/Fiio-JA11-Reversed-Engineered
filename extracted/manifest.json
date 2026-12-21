@@ -1,0 +1,165 @@
+{
+  "source_file": "JA11_Ztech_KT2040.bin",
+  "total_size": 67312,
+  "base_address": "0x00080000",
+  "header": {
+    "magic": "KT_Helios_v1b___",
+    "chip": "KT02H20B",
+    "size_tag": "Size",
+    "file_size": 67312,
+    "commit": "75503ea",
+    "date_ver": "2025-06-30 V:1.0",
+    "entry_tag": "ENTY",
+    "entry_addr": "0x00083000",
+    "entry_param": "0x0001d188"
+  },
+  "config": {
+    "tag": "REG:",
+    "version": "2.2.0",
+    "build_date": "Jul  8 2025",
+    "build_time": "19:24:29",
+    "commit": "75503ea",
+    "perf_cfg": [
+      4,
+      13
+    ],
+    "usb_manufacturer": "Ztech",
+    "usb_product": "KT2040",
+    "usb_serial": "2020-02-20-0000-0000-0000",
+    "usb_vid": "0x2972",
+    "usb_pid": "0x0102",
+    "sentinel": "0x12345678",
+    "peq_banks": [
+      {
+        "offset": "0x01060",
+        "header0": 2,
+        "header1": 0,
+        "bands": [
+          {
+            "band": 1,
+            "type": 0,
+            "freq_hz": 1000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 2,
+            "type": 0,
+            "freq_hz": 2000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 3,
+            "type": 0,
+            "freq_hz": 5000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 4,
+            "type": 0,
+            "freq_hz": 8000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 5,
+            "type": 0,
+            "freq_hz": 10000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          }
+        ]
+      },
+      {
+        "offset": "0x01090",
+        "header0": 2,
+        "header1": 0,
+        "bands": [
+          {
+            "band": 1,
+            "type": 0,
+            "freq_hz": 1000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 2,
+            "type": 0,
+            "freq_hz": 2000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 3,
+            "type": 0,
+            "freq_hz": 5000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 4,
+            "type": 0,
+            "freq_hz": 8000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          },
+          {
+            "band": 5,
+            "type": 0,
+            "freq_hz": 10000,
+            "q": 0.707,
+            "q_raw": 707,
+            "gain_db": 0.0,
+            "gain_raw": 0
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "file": "header.bin",
+      "start": "0x00000",
+      "end": "0x00050",
+      "size": 80
+    },
+    {
+      "file": "config_block.bin",
+      "start": "0x01000",
+      "end": "0x01388",
+      "size": 904
+    },
+    {
+      "file": "code.bin",
+      "start": "0x03000",
+      "end": "0x0c7b0",
+      "size": 38832
+    },
+    {
+      "file": "rodata_and_descriptors.bin",
+      "start": "0x0c7b0",
+      "end": "0x106f0",
+      "size": 16192
+    }
+  ]
+}
